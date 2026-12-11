@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "commandscanner",
+  "version": "${version}",
+  "name": "CommandScanner",
+  "description": "Records observable Minecraft command behaviour and GUI interactions for Skript recreation.",
+  "environment": "client",
+  "entrypoints": { "client": ["net.commandscanner.CommandScanner"] },
+  "mixins": ["commandscanner.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
